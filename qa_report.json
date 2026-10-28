@@ -1,0 +1,190 @@
+{
+  "timestamp": 1791609521.0812368,
+  "routes_checked": [
+    {
+      "route": "01_landing",
+      "path": "/",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\01_landing_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "02_login",
+      "path": "/login",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\02_login_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "03_register",
+      "path": "/register",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\03_register_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "04_dashboard",
+      "path": "/dashboard",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\04_dashboard_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "05_resume",
+      "path": "/resume-analyzer",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\05_resume_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "06_careers",
+      "path": "/careers",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\06_careers_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "07_skill_gap",
+      "path": "/skill-gaps",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\07_skill_gap_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "08_recommendations",
+      "path": "/recommendations",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\08_recommendations_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "09_projects",
+      "path": "/projects",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\09_projects_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "10_roadmap",
+      "path": "/roadmap",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\10_roadmap_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "11_progress",
+      "path": "/progress",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\11_progress_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "12_profile",
+      "path": "/profile",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\12_profile_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "13_onboarding",
+      "path": "/onboarding",
+      "viewport": "desktop",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\13_onboarding_desktop.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "01_landing",
+      "path": "/",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\01_landing_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "02_login",
+      "path": "/login",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\02_login_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "03_register",
+      "path": "/register",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\03_register_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "04_dashboard",
+      "path": "/dashboard",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\04_dashboard_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "05_resume",
+      "path": "/resume-analyzer",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\05_resume_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "06_careers",
+      "path": "/careers",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\06_careers_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "07_skill_gap",
+      "path": "/skill-gaps",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\07_skill_gap_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "08_recommendations",
+      "path": "/recommendations",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\08_recommendations_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "09_projects",
+      "path": "/projects",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\09_projects_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "10_roadmap",
+      "path": "/roadmap",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\10_roadmap_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "11_progress",
+      "path": "/progress",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\11_progress_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "12_profile",
+      "path": "/profile",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\12_profile_mobile.png",
+      "hasOverflow": false
+    },
+    {
+      "route": "13_onboarding",
+      "path": "/onboarding",
+      "viewport": "mobile",
+      "screenshot": "D:\\Desktop\\ai_project\\qa_screenshots\\13_onboarding_mobile.png",
+      "hasOverflow": false
+    }
+  ],
+  "console_errors": [],
+  "network_errors": [],
+  "layout_issues": []
+}
