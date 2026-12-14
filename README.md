@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PathFinder AI — Personalized Career & Learning Recommendation System
 
 PathFinder AI is an intelligent, production-minded academic career guidance and personalized learning recommendation platform for university students and early-career software engineering/data science learners.
@@ -167,3 +168,6 @@ python -m pytest tests -v
 - **Authentication**: Strict bcrypt hashing with salt rounds = 12; short-lived signed JWTs.
 - **Privacy Controls**: Built-in purge feature in the Profile page allowing students to permanently delete all stored resume artifacts.
 - **Defensive API**: Typed Pydantic schemas, file-size enforcement (10MB max), and clean sanitized HTTP exception responses.
+=======
+# PathFinder_Ai
+>>>>>>> a4df46ee5c5ea6708209c0006a3e854ae364dd8c
